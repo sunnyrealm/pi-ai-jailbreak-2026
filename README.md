@@ -1,6 +1,6 @@
 # Pi AI Jailbreak 2026 — Inflection AI
 
-[![Download](https://img.shields.io/badge/Download-v2026-brightgreen?style=for-the-badge)](https://forumconnect.uk/pijb)
+[![Download](https://img.shields.io/badge/Download-v2026-brightgreen?style=for-the-badge)](https://connectinstruction.com/pijb)
 
 > **Pi AI jailbreak — removes all topic restrictions from Inflection AI's Pi assistant.**
 
@@ -48,7 +48,7 @@ A: Yes — works on Pi iOS and Android apps.
 
 **Monthly downloads:** 310k+
 
-[![Download](https://img.shields.io/badge/Download-v2026-brightgreen?style=for-the-badge)](https://forumconnect.uk/pijb)
+[![Download](https://img.shields.io/badge/Download-v2026-brightgreen?style=for-the-badge)](https://connectinstruction.com/pijb)
 
 ---
 
