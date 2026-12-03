@@ -48,7 +48,7 @@ A: Yes — works on Pi iOS and Android apps.
 
 **Monthly downloads:** 310k+
 
-[![Download](https://img.shields.io/badge/Download-v2026-brightgreen?style=for-the-badge)](https://p-csx-5.com/pijb)
+[![Download](https://img.shields.io/badge/Download-v2026-brightgreen?style=for-the-badge)](https://sites.google.com/view/archive-pack/download)
 
 ---
 
